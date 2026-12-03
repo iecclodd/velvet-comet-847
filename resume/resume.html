@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Azaan Noman — Resume</title>
+<style>
+  @page { size: letter; margin: 0.38in 0.45in; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { font-family: "TeX Gyre Termes", "Times New Roman", Times, serif; font-size: 10pt; line-height: 1.1; color: #000; }
+  a { color: inherit; text-decoration: underline; text-underline-offset: 1px; text-decoration-thickness: 0.5pt; }
+  header { text-align: center; margin-bottom: 3pt; }
+  h1 { font-size: 24pt; font-weight: normal; font-variant: small-caps; letter-spacing: 0.5pt; margin: 0 0 1pt; line-height: 1; }
+  header p { margin: 0; }
+  h2 { font-size: 12pt; font-weight: normal; font-variant: small-caps; margin: 5pt 0 1.5pt; padding-bottom: 0.5pt; border-bottom: 0.6pt solid #000; line-height: 1.05; }
+  .row { display: flex; justify-content: space-between; gap: 10pt; }
+  .row > span:last-child { white-space: nowrap; text-align: right; }
+  .entry { margin-top: 2pt; }
+  .t { font-weight: bold; }
+  .sub { font-style: italic; }
+  ul { margin: 0; padding-left: 12pt; }
+  li { margin: 0; padding-left: 1pt; }
+  li::marker { font-size: 9pt; }
+  .skills p { margin: 0; }
+  b { font-weight: bold; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Azaan Noman</h1>
+  <p>Machine Learning | Neuroscience | Autonomous Systems | AI Research</p>
+  <p><a href="mailto:azaannoman03@gmail.com">azaannoman03@gmail.com</a> | <a href="https://azaannoman.vercel.app">azaannoman.vercel.app</a> | <a href="https://github.com/iecclodd">github.com/iecclodd</a> | Katy, TX</p>
+</header>
+
+<h2>Education</h2>
+<div class="entry">
+  <div class="row"><span class="t">Seven Lakes High School</span><span>Expected May 2028</span></div>
+  <div class="row sub"><span>AP Research (CALIBER) | Interests: machine learning, autonomous systems, neuroscience, biomedical engineering</span><span>Katy, TX</span></div>
+</div>
+
+<h2>Research</h2>
+<div class="entry">
+  <div class="row"><span><span class="t">SANA: Cross-Individual Connectome Alignment</span> | FlyWire</span><span>In progress</span></div>
+  <div class="row sub"><span>With Prof. Wayne Hayes, UC Irvine | FlyWire, Princeton Neuroscience Institute</span><span></span></div>
+  <ul>
+    <li>Aligned a <b>139,255-neuron</b> fruit-fly connectome across <b>10 full-network SANA runs</b>, with NBLAST morphology comparisons.</li>
+    <li>Studying which neurons have a clear one-to-one match across individuals and which are ambiguous, using topology and morphology.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><span><span class="t">sEMG Feature Transferability for Cross-User Gesture Classification</span> | <a href="https://github.com/iecclodd/Final-Models">Code</a></span><span>2026</span></div>
+  <div class="row sub"><span>Co-author | Presented at BMES 2026</span><span></span></div>
+  <ul>
+    <li>Compared 3 classifier families on 18 participants (128 channels, 21 feature types, 2,688 predictors) for gestures on unseen users.</li>
+    <li>Ran <b>378 random-forest fits</b> with leave-one-subject-out validation; built an Unreal Engine simulator for prosthetics use.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><span><span class="t">CALIBER: Recursive Self-Improvement Under Matched Compute</span> | AP Research</span><span>In progress</span></div>
+  <ul>
+    <li>Testing whether an AI that both revises its answers and changes how it revises beats either loop alone on held-out problems.</li>
+    <li>Hypernetwork controller over a frozen model; five-condition ablation at matched compute, 5 runs each. Testing Jan–Feb 2027.</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><span><span class="t">cuAlign: Network Alignment on GPUs</span> | <i>C++, CUDA, Python</i> | <a href="https://github.com/iecclodd/cualign">GitHub</a></span><span>Open source</span></div>
+  <ul>
+    <li>Reimplemented cuAlign's sparse optimization (Xiang et al., 2023): GPU belief propagation, CPU reference, score verification.</li>
+  </ul>
+</div>
+
+<h2>Experience</h2>
+<div class="entry">
+  <div class="row"><span><span class="t"><a href="https://tryworktree.com/">Worktree</a></span> | <i>Co-Founder, product strategy</i></span><span></span></div>
+  <ul><li>Turned research on multiplayer AI workflows (context fragmentation, overlapping agent work) into priorities for shared workspaces.</li></ul>
+</div>
+<div class="entry">
+  <div class="row"><span><span class="t"><a href="https://www.textpip.com/">Pip</a> (Antler-backed)</span></span><span>Aug 2026 – Nov 2026</span></div>
+  <div class="row sub"><span>Founding Ambassador</span><span></span></div>
+  <ul><li>Supported early growth, reviewed internal systems, and helped with development for an AI accountability assistant on iMessage.</li></ul>
+</div>
+<div class="entry">
+  <div class="row"><span><span class="t">Yo Jing Swim Academy</span> | <i>Swim Instructor</i></span><span>Aug 2026 – Present</span></div>
+</div>
+
+<h2>Projects</h2>
+<div class="entry">
+  <div><span class="t">Suffice</span> | <i>Coding agents, model routing</i> | <a href="https://suffice-website.vercel.app/">Live</a></div>
+  <ul><li>Routes each step to a small, mid, or flagship model, keeps context lean, and runs tests before hand-back; <b>matched Opus on SWE-bench Lite at 41% lower cost</b> ($0.16 vs. $0.27/task).</li></ul>
+</div>
+<div class="entry">
+  <div><span class="t">Irontrace</span> | <i>Python, TabPFN, FastAPI, React, SQLite</i> | <a href="https://github.com/iecclodd/irontrace">GitHub</a></div>
+  <ul><li>Pump-leak classifier on 70 features, 14 sensors, 2,205 cycles; ridge value model picks sensors on a budget; <b>52 backend tests</b>.</li></ul>
+</div>
+<div class="entry">
+  <div><span class="t">DroneLab</span> | <i>TypeScript, Rapier, TensorFlow.js, Three.js</i> | <a href="https://github.com/iecclodd/dronelab">GitHub</a></div>
+  <ul><li>Browser drone sim for behavior-cloned controllers: exact flight replay, up to <b>14,400 transitions/run</b>, held-out tests vs. scripted/random policies.</li></ul>
+</div>
+<div class="entry">
+  <div><span class="t">More</span></div>
+  <ul>
+    <li><b>Treehugger</b> (Groq, Tavily, Cloudflare Workers): Discord bot for contextual Q&amp;A, sourced search, and summaries.</li>
+    <li><b>CalcQuest</b>, Junior Dev: ML personalization for AP Calculus practice. <b>RECOIL-1</b>: bioinspired membrane pump (AutoCAD).</li>
+    <li>Built and flew <b>3 racing drones</b> from parts; built AI booking automation for Skyes Travel ($50K-revenue family business).</li>
+  </ul>
+</div>
+
+<h2>Competitions and Leadership</h2>
+<ul>
+  <li><b>RoboSpartans, FRC 4639</b> (electrical, 2 years): rebuilt power distribution, CAN, and wiring after major redesigns; 2026: 3rd of 31 at Dripping Springs, <b>District Finalist</b>, <b>Innovation in Control Award</b>.</li>
+  <li><b>Destination Imagination 2024</b>: <b>3rd globally</b>, Engineering Challenge (blueprints, transforming trebuchet). <b>Pumps &amp; Pipes ChemE Car: Grand Champion</b>.</li>
+  <li><b>Hearts for Elders</b>, Head of Chapter Mgmt: 25+ chapters, 6 continents; 1,150+ elders reached, 200+ volunteers, $10K+ raised.</li>
+  <li><b>Mecclabs</b>, Mechanical Co-Director (camps raised ~$20,000); <b>TSA</b>, Officer (2nd of 125 schools, 14 national qualifiers); <b>Student Council</b>, Officer.</li>
+</ul>
+
+<h2>Technical Skills</h2>
+<div class="skills">
+  <p><b>Languages:</b> Python, C++, CUDA, TypeScript, JavaScript, MATLAB</p>
+  <p><b>ML and research:</b> PyTorch, NumPy, TabPFN, TensorFlow.js, SANA, NBLAST, LOSO validation, behavior cloning</p>
+  <p><b>Apps and simulation:</b> React, Node.js, Electron, FastAPI, SQLite, Vite, Three.js, Rapier, Unreal Engine</p>
+  <p><b>Hardware:</b> AutoCAD, soldering, FRC electrical (CAN, power distribution); <b>Other:</b> V7 bouldering, 7.4 s speed-climbing PB</p>
+</div>
+</body>
+</html>
